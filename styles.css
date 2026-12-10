@@ -42,7 +42,7 @@ header{
   justify-content: space-between;
   align-items: center;
   padding: 10px 18px;
-  background: var(--bg);
+  background: rgba(0,0,0,0.9);
   width: 100%;
   flex-wrap: wrap;
   color: var(--foreground);
@@ -52,6 +52,7 @@ header{
   left: 0;
   right: 0;
   z-index: 8;
+  border-bottom: 2px solid var(--border-line);
 }
 
 
@@ -64,13 +65,12 @@ header{
 .background-switch{
   padding: 8px 16px;
   border: none;
-  color: var(--bg);
+  color: black;
   border-radius: 12px;
   font-weight: 800;
   cursor: pointer;
   min-width: 90px;
-  transition: background 1s ease;
-  background: var(--foreground);
+  transition: background 0.2s ease;
 }
 
 button:active{
@@ -230,9 +230,10 @@ dl dd{
   padding: 4px 10px;
   border: none;
   border-radius: 20px;
-  background: var(--bg);
+  background: var(--foreground);
   text-align: center;
   white-space: nowrap;
+  color: var(--bg);
 }
 
 @media (max-width: 560px){
@@ -277,7 +278,7 @@ dl dd{
   border: none;
   border-radius: 10px;
   font-weight: 700;
-  background: var(--card-bg);
+  background: #5f5dd1;
   color: var(--foreground);
 }
 
@@ -308,7 +309,7 @@ dl dd{
   border-radius: 9px;
   border: none;
   font-weight: 800;
-  font-size: clamp(1rem, 12vw, 1.6rem);
+  font-size: clamp(1rem, 3vw, 1.6rem);
 }
 
 .export-box{
@@ -335,8 +336,9 @@ dl dd{
 
 .active{
   border: none;
-  background: var(--bg);
+  background: var(--foreground);
   border-radius: 10px;
+  color: var(--bg);
 }
 
 .copy-btn{
