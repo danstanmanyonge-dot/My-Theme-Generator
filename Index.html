@@ -27,17 +27,12 @@
         <div class="color-card">
           
           <div class="window">
-            <input type="color" class="color-window" value="#ffec1f">
+            <input type="color" id="large-swatch" class="color-window" value="#ffec1f">
             <input type="hex" class="color-input" value="#ffec1f">
             <button class="color-switch">Random</button>
           </div>
           <div class="sub-windows">
-            <input type="color" class="small-window" value="#1fff23">
-            <input  type="color"  class="small-window" value="#1fa6ff">
-            <input  type="color" class="small-window" value="#d21fff">
-            <input  type="color"  class="small-window" value="#ff1f84">
-            <input  type="color"  class="small-window" value="#ff8f1f">
-            <input  type="color" class="small-window" value="#fbff1f">
+            
           </div>
           
         </div>
@@ -56,37 +51,42 @@
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Surface</dt><dd>ratio</dd></dl>
           </div>
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Raised</dt><dd>ratio</dd></dl>
           </div>
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Muted text</dt><dd>ratio</dd></dl>
           </div>
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Brand</dt><dd>ratio</dd></dl>
           </div>
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Brand Soft</dt><dd>ratio</dd></dl>
           </div>
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Success</dt><dd>ratio</dd></dl>
           </div>
 
           <div class="inside-card">
             <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
+            <dl><dt>Warning</dt><dd>ratio</dd></dl>
+          </div>
+
+          <div class="inside-card">
+            <span class="letter">Aa</span>
+            <dl><dt>Danger</dt><dd>ratio</dd></dl>
           </div>
         </div>
 
@@ -110,18 +110,18 @@
           <h2>Text color</h2>
           <div class="window">
             
-            <input type="color" value="#004380" class="color-window">
-            <input type="hex" class="color-input" value="#004380">
+            <input type="color" value="#004380" class="color-window text-window">
+            <input type="hex"  id= "text-hex" class="color-input" value="#004380">
           </div>
           <h2>Background</h2>
           <div class="window">
-            <input type="color" value="#00ec68" class="color-window">
-            <input type="hex" class="color-input" value="#00ec68">
+            <input type="color" id="background-paint" value="#00ec68" class="color-window">
+            <input type="hex" id="background-hex" class="color-input" value="#00ec68">
           </div>
 
-          <div class="inside-card">
-            <span class="large">The quick brown fox</span>
-            <p>Readable text keeps people on your page.</p>
+          <div class="inside-card lab-window">
+            <span class="large headings">The quick brown fox</span>
+            <p class="paragraphs">Readable text keeps people on your page.</p>
           </div>
 
           <div class="window">
@@ -136,10 +136,10 @@
 
           <div class="window">
             <button class="technical">Swap</button>
-            <button class="technical">Fix to AA</button>
+            <button class="technical" id="one">Fix to AA</button>
           </div>
 
-          <div class="window">
+         <div class="window">
             <button class="technical">Auto black or white</button>
           </div>
         </div>
@@ -155,7 +155,7 @@
             <p>
               Name colors by job.Every--x has an --on-x.
             </p>
-            <span class="box-box">brand / on-brand</span>
+            <span class="box-box variant">brand / on-brand</span>
           </div>
 
           <div class="inside-card">
@@ -196,7 +196,7 @@
             <div class="export-box">
               <button class="export active">CSS</button>
               <button class="export">Tailwind</button>
-              <button class="export">JSON</button>
+              <button  class="export">JSON</button>
             </div>
 
             <div class="inside-card bo bx">
@@ -216,7 +216,7 @@
                 }
               </p>
             </div>
-            <button class="copy-btn">Copy</button>
+            <button id="copy-color-themes" class="copy-btn">Copy</button>
           </div>
           
         </div>
