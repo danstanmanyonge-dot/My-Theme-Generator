@@ -1,3 +1,2 @@
-A simple Tool  build with  Vanilla HTML,CSS and JavaScript  Query methods to help me with accessibility guidelines as I prepare my developmental projects
-. 
-Note: I cannot assure 💯 flexibility since I just designed it as a basic tool for myself at first, But am always available and open for mentorship and ideas.
+A simple tool built with vanilla HTML, CSS, and JavaScript to help me follow accessibility guidelines while preparing my development projects.
+Note: I built this as a basic tool for myself first, so I can't guarantee flexibility. I'm always open to mentorship and ideas!.
