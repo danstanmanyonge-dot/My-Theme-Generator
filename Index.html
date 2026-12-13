@@ -1,229 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Theme Studio.com</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header>
-      <div class="name">Theme Studio</div>
-      <button id="bg-switch" class="background-switch">Dark</button>
-    </header>
-    
-    <main>
-     <section class="section-1">
-       <h1>Theme Studio Pro</h1>
-       <p>
-         One Color in. A full design system out:
-         layered surfaces,background and foreground
-         pairs, and contrast that pases.
-       </p>
-     </section>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theme Studio Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-      <section class="section-2">
-        
-        <div class="color-card">
-          
-          <div class="window">
-            <input type="color" id="large-swatch" class="color-window" value="#ffec1f">
-            <input type="hex" class="color-input" value="#ffec1f">
-            <button class="color-switch">Random</button>
-          </div>
-          <div class="sub-windows">
-            
-          </div>
-          
+  <!-- ===== HEADER:  Light / Dark ===== -->
+  <div class="bar">
+    <div>
+      <b>Theme Studio</b>
+      <div class="seg">
+        <button id="mL">Light</button>
+        <button id="mD">Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <h1>Theme Studio Pro</h1>
+    <p class="lead">One color in. A full design system out: layered surfaces, background and foreground pairs, and contrast that passes.</p>
+
+    <!-- ===== 1. BRAND COLOR: Chagua rangi ===== -->
+    <section class="card">
+      <div class="row">
+        <input type="color" id="pk" value="#6d5efc">
+        <input class="hex" id="hx" maxlength="7" value="#6d5efc">
+        <button class="btn" id="rnd">Random</button>
+      </div>
+      <!-- Presets zinajazwa na JS -->
+      <div class="presets" id="pre"></div>
+    </section>
+
+    <!-- ===== 2. PAIRS: Background + Text ===== -->
+    <section class="card">
+      <h2>Background and foreground pairs</h2>
+      <p class="sub">Every background gets its own readable text color. The badge shows the contrast ratio.</p>
+      <div class="roles" id="roles"></div>
+    </section>
+
+    <!-- ===== 3. SCALE: Rangi 10 ===== -->
+    <section class="card">
+      <h2>Color scale</h2>
+      <p class="sub">Tap a shade to copy it.</p>
+      <div class="scale" id="scale"></div>
+    </section>
+
+    <!-- ===== 4. CONTRAST LAB: Jaribu text na background ===== -->
+    <section class="card">
+      <h2>Contrast lab</h2>
+      <p class="sub">Test any text and background. Let the tool fix a failing pair.</p>
+      <div class="lab">
+        <div class="pick">
+          <label>Text color
+            <span class="row">
+              <input type="color" id="fgc" value="#8f84ff">
+              <input class="hex" id="fgh" maxlength="7" value="#8f84ff">
+            </span>
+          </label>
+          <label>Background
+            <span class="row">
+              <input type="color" id="bgc" value="#ffffff">
+              <input class="hex" id="bgh" maxlength="7" value="#ffffff">
+            </span>
+          </label>
         </div>
-
-
-        <!--card-2-->
-
-        <div class="color-card">
-          <h2>background and foreground pairs</h2>
-          <p>Every background gets it's own readable text color. The badge shows the contrast ratio.</p>
-          
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Page</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Surface</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Raised</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Muted text</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Brand</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Brand Soft</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Success</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Warning</dt><dd>ratio</dd></dl>
-          </div>
-
-          <div class="inside-card">
-            <span class="letter">Aa</span>
-            <dl><dt>Danger</dt><dd>ratio</dd></dl>
-          </div>
+        <div class="sample" id="sample">
+          <h3>Accessible text: </h3>
+          <p>Keeps people on your page.</p>
         </div>
-
-
-        <div class="color-card">
-          <h2>Color Scale</h2>
-          <p>Tap a shade to copy it.</p>
-          
-          <div class="scale">
-           <!--Color scale here-->
-          </div>
-          
+        <div class="grades" id="grades"></div>
+        <div class="row">
+          <button class="btn" id="swap">Swap</button>
+          <button class="btn p" id="fix">Fix to AA</button>
+          <button class="btn" id="auto">Auto black or white</button>
         </div>
+      </div>
+    </section>
 
-        <div class="color-card">
-          <h2>Contrast lab</h2>
-          <p>
-            Test any text and background. Let the
-            tool fix a failing pair.
-          </p>
-          <h2>Text color</h2>
-          <div class="window">
-            
-            <input type="color" value="#004380" class="color-window text-window">
-            <input type="hex"  id= "text-hex" class="color-input" value="#004380">
-          </div>
-          <h2>Background</h2>
-          <div class="window">
-            <input type="color" id="background-paint" value="#00ec68" class="color-window">
-            <input type="hex" id="background-hex" class="color-input" value="#00ec68">
-          </div>
-
-          <div class="inside-card lab-window">
-            <span class="large headings">The quick brown fox</span>
-            <p class="paragraphs">Readable text keeps people on your page.</p>
-          </div>
-
-          <div class="window">
-          <h2 class="large-ratio">3.04:1</h2>
-          <div  class="pill-ratio">AA text <span>fail</span></div>
-          </div>
-
-          <div class="window">
-            <div class="pill-ratio">Large <span>pass</span></div>
-            <div class="pill-ratio">AAA text <span>fail</span></div>
-          </div>
-
-          <div class="window">
-            <button class="technical">Swap</button>
-            <button class="technical" id="one">Fix to AA</button>
-          </div>
-
-         <div class="window">
-            <button class="technical">Auto black or white</button>
-          </div>
+    <!-- ===== 5. TECHNIQUES: Mbinu 4 ===== -->
+    <section class="card">
+      <h2>Techniques</h2>
+      <p class="sub">Four habits that make themes look professional.</p>
+      <div class="tech">
+        <div class="t">
+          <h3>Paired tokens</h3>
+          <p>Name colors by job. Every --x has an --on-x.</p>
+          <div class="demo" style="background:var(--brand);color:var(--on-brand)">brand / on-brand</div>
         </div>
-
-        <div class="color-card">
-          <h2>Techniques</h2>
-          <p>
-            Four habits that makes themes look professional.
-          </p>
-
-          <div class="inside-card">
-            <h2>Paired Tokens</h2>
-            <p>
-              Name colors by job.Every--x has an --on-x.
-            </p>
-            <span class="box-box variant">brand / on-brand</span>
-          </div>
-
-          <div class="inside-card">
-            <h2>Auto foreground</h2>
-            <p>
-              Pick black or white from background's luminance.
-            </p>
-            
-            <div class="other-indicators">
-              <span>Aa</span><span>Aa</span><span>Aa</span><span>Aa</span>
-            </div>
-            
-          </div>
-
-          <div class="inside-card">
-            <h2>Layered surfaces</h2>
-            <p>Lighter in dark mode, the higher it sits.</p>
-
-            <div class="inside-card bo">
-              <div class="inside-card">
-                <h2>surface</h2>
-                <span class="box-box">raised</span>
-              </div>
+        <div class="t">
+          <h3>Auto foreground</h3>
+          <p>Pick black or white from the background's luminance.</p>
+          <div id="autod" class="row" style="gap:6px"></div>
+        </div>
+        <div class="t">
+          <h3>Layered surfaces</h3>
+          <p>Lighter in dark mode, the higher it sits.</p>
+          <div class="layers">
+            <div class="layer-surface">surface
+              <div class="layer-raised">raised</div>
             </div>
           </div>
-
-          <div class="inside-card">
-            <h2>Soft tints</h2>
-            <p>
-              A pale background with strong text, for badges and alerts.
-            </p>
-            <span class="box-box">brand-soft</span>
-          </div>
-
-          <div class="inside-card">
-            <h2>Export</h2>
-            
-            <div class="export-box">
-              <button class="export active">CSS</button>
-              <button class="export">Tailwind</button>
-              <button  class="export">JSON</button>
-            </div>
-
-            <div class="inside-card bo bx">
-              <p>
-                :root{
-                
-                }
-              </p>
-              <p>
-                @media(prefers-color-scheme: dark){
-                
-                }
-              </p>
-              <p>
-                :root[data-theme: light]{
-                
-                }
-              </p>
-            </div>
-            <button id="copy-color-themes" class="copy-btn">Copy</button>
-          </div>
-          
         </div>
-  
-        
-      </section>
-    </main>
-    <script src="script.js" defer></script>
-  </body>
+        <div class="t">
+          <h3>Soft tints</h3>
+          <p>A pale brand background with strong text, for badges and alerts.</p>
+          <div class="demo" style="background:var(--brand-soft);color:var(--on-brand-soft)">brand-soft</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. EXPORT: CSS / JSON / Tailwind ===== -->
+    <section class="card">
+      <h2>Export</h2>
+      <div class="seg tabs">
+        <button id="fC">CSS</button>
+        <button id="fJ">JSON</button>
+        <button id="fT">Tailwind</button>
+      </div>
+      <pre id="code"></pre>
+      <button class="btn p" id="copy">Copy</button>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+
+
+  <script src="script.js"></script>
+</body>
 </html>
